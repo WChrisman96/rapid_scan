@@ -1,0 +1,45 @@
+# Start here
+
+**Updating from 0.1.0?** Open your old version first and download your CSV as a backup. Tickets you already printed still work.
+
+## 1. Open Rapid Scan
+**Mac:** unzip `Rapid_Scan-Mac.zip`, move **Rapid Scan** to Applications, and open it.
+
+**Windows:** right-click `Rapid_Scan-Windows.zip`, choose **Extract All**, keep the files together, and double-click **Rapid Scan**.
+
+**Any computer:** open `Rapid_Scan.html` with Chrome or Edge (right-click > Open with).
+
+**If you see a security warning:** the Mac app and Windows launcher are not signed by a paid developer account. Only run them if you trust where you got them. On a school computer, ask IT first.
+- Mac: after trying to open it once, go to System Settings > Privacy & Security and choose Open Anyway.
+- Any computer: opening `Rapid_Scan.html` in your browser avoids the launcher.
+
+## 2. Set up a ticket
+1. Choose **Rapid Scan** on the home screen. **How to use it** has the steps and a one-minute video.
+2. Set the number of questions and the answer key.
+3. Download the tickets, print at 100% / actual size, and cut each page into four.
+4. In step 5, set the date and ticket name before scanning, so repeated numbers are caught.
+
+## 3. Scan
+- **Self-scan station:** students hold a ticket under the camera and wait for the beep. If something is unclear, they fix it on screen, so leave a mouse or touchscreen within reach.
+- **Scan a stack:** place or flip tickets one at a time and listen for each beep.
+- **Upload:** choose a PDF or photos with all corner squares showing.
+
+Students should fill bubbles darkly and erase mistakes completely.
+
+## 4. Check, reteach, save
+1. Fix or confirm the highlighted marks. Highlighted tickets are not saved until you do.
+2. Add why students might pick a wrong answer, then show the class view.
+3. Save after each period. The next day, use **Open a past ticket**.
+
+## Camera not working?
+- Mac: System Settings > Privacy & Security > Camera, then turn on Rapid Scan or your browser.
+- Windows: Settings > Privacy & security > Camera, then turn on access, including for desktop apps.
+- Use good light, lay the ticket flat, and keep all four corner squares in view.
+
+## Keep your scores safe
+Download the CSV each week. The Mac app, the Windows launcher and your browser each keep **separate** scores, so pick one.
+- Mac app: scores are in a file. Use File > Show Score File in Finder to back it up.
+- Windows launcher: scores are in a "Rapid Scan" folder inside AppData\Local.
+- Browser: clearing browser data erases saved scores.
+
+**Try first:** run a few practice tickets and compare the results by eye.
